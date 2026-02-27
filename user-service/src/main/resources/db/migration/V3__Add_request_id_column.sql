@@ -1,0 +1,2 @@
+ALTER TABLE logs ADD COLUMN request_id BIGINT;
+ALTER TABLE logs ALTER COLUMN request_id SET NOT NULL;
